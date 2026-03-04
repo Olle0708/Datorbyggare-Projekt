@@ -1,0 +1,17 @@
+{
+  "cpu": [
+    {
+      "id": 1,
+      "name": "Ryzen 5 5600X",
+      "price": 1899,
+      "socket": "AM4"
+    }
+  ],
+  "gpu": [
+    {
+      "id": 2,
+      "name": "RTX 4060",
+      "price": 3999
+    }
+  ]
+}

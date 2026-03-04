@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datorbyggare - Hem</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="text-xl font-bold">Datorbyggare</h1>
+      <ul class="hidden md:flex gap-6">
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="component.html">Komponenter</a></li>
+        <li><a href="pcbuilder.html">Bygg dator</a></li>
+        <li><a href="forum.html">Forum</a></li>
+        <li><a href="guides.html">Guider</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <main class="max-w-7xl mx-auto p-4 mb-10">
+
+  <section class="mb-10">
+    <h2 class="text-3xl font-bold mb-3">Processor (CPU)</h2>
+    <p class="text-gray-700 max-w-3xl">
+      Processorn är datorns hjärna. Den utför beräkningar, hanterar instruktioner
+      och påverkar hur snabbt och responsivt hela systemet känns.
+    </p>
+  </section>
+
+  <section class="component-grid">
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Kärnor (Cores)</h3>
+      <p class="text-sm text-white-700">
+        En kärna är en fysisk beräkningsenhet i processorn.
+        Fler kärnor gör att datorn kan arbeta med flera uppgifter samtidigt,
+        vilket är viktigt för multitasking, rendering och moderna spel.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Trådar (Threads)</h3>
+      <p class="text-sm text-white-700">
+        Trådar är virtuella arbetsuppgifter som en kärna kan hantera.
+        Med tekniker som Hyper-Threading kan en kärna arbeta med två trådar
+        samtidigt, vilket ökar effektiviteten.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Klockfrekvens</h3>
+      <p class="text-sm text-white-700">
+        Klockfrekvensen mäts i GHz och beskriver hur snabbt en kärna kan arbeta.
+        Högre frekvens ger bättre prestanda i uppgifter som inte kan delas
+        upp över flera kärnor.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Cache-minne</h3>
+      <p class="text-sm text-white-700">
+        Cache är ett mycket snabbt minne i processorn som lagrar ofta använda
+        data. Mer cache kan ge bättre prestanda i spel och krävande program.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Socket</h3>
+      <p class="text-sm text-white-700">
+        Socket är den fysiska anslutningen mellan CPU och moderkort.
+        Processorn måste ha samma socket som moderkortet för att vara kompatibel.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">TDP / Effektförbrukning</h3>
+      <p class="text-sm text-white-700">
+        TDP anger hur mycket värme processorn kan avge.
+        Detta påverkar vilken kylare som behövs och hur strömhungrig datorn blir.
+      </p>
+    </article>
+
+  </section>
+
+    <section class="mb-10">
+    <h2 class="text-3xl font-bold mb-3">Företag</h2>
+  </section>
+
+  <section class="component-grid">
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Intel</h3>
+      <img src="img/Intel_logo_(2006-2020).svg.png" alt="Intel Logo">
+      <p class="text-sm text-white-700">
+        En kärna är en fysisk beräkningsenhet i processorn.
+        Fler kärnor gör att datorn kan arbeta med flera uppgifter samtidigt,
+        vilket är viktigt för multitasking, rendering och moderna spel.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">AMD</h3>
+      <p class="text-sm text-white-700">
+        En kärna är en fysisk beräkningsenhet i processorn.
+        Fler kärnor gör att datorn kan arbeta med flera uppgifter samtidigt,
+        vilket är viktigt för multitasking, rendering och moderna spel.
+      </p>
+    </article>
+
+  </section>
+
+  <!-- Tips-sektion -->
+  <section class="mt-10 component-card">
+    <h3 class="font-bold text-lg mb-2">💡 Tips när du väljer CPU</h3>
+    <ul class="list-disc list-inside text-sm text-white-700">
+      <li>Spel → hög klockfrekvens + bra single-core-prestanda</li>
+      <li>Redigering & streaming → fler kärnor och trådar</li>
+      <li>Kontrollera alltid socket mot moderkortet</li>
+    </ul>
+  </section>
+
+</main>
+
+  <footer>
+    <p>@ Datorbyggare - 2026</p>
+  </footer>
+
+</body>
+</html>

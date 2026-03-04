@@ -1,0 +1,21 @@
+.button {
+  background-color: $secondary;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+
+  &:hover {
+    background-color: darken($secondary, 10%);
+  }
+}
+
+.component-card {
+  background: white;
+  padding: $padding;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: $margin;
+}
