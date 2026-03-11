@@ -98,3 +98,12 @@ footer {
 .component-card:hover {
   transform: translateY(-4px);
 }
+
+.brand-logo {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin: 0.5rem auto 1rem auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPU – Grafikkort</title>
+
+  <link rel="stylesheet" href="css/main.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<header>
+ <nav>
+      <h1 class="text-xl font-bold">Datorbyggare</h1>
+      <ul class="hidden md:flex gap-6">
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="component.html">Komponenter</a></li>
+        <li><a href="pcbuilder.html">Bygg dator</a></li>
+        <li><a href="forum.html">Forum</a></li>
+        <li><a href="guides.html">Guider</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+      </ul>
+    </nav>
+</header>
+
+<main class="max-w-7xl mx-auto p-4">
+
+  <!-- Intro -->
+  <section class="mb-10">
+    <h2 class="text-3xl font-bold mb-3">Grafikkort (GPU)</h2>
+    <p class="text-white-700 max-w-3xl">
+      Grafikkortet ansvarar för att rita bilder, videor och 3D-grafik på skärmen. 
+      Det påverkar prestanda i spel, 3D-program och videoredigering.
+    </p>
+  </section>
+
+  <!-- Grundläggande begrepp -->
+  <section class="component-grid">
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">CUDA / Stream Cores</h3>
+      <p class="text-sm text-white-700">
+        GPU:er har tusentals små beräkningsenheter, kallade CUDA Cores (NVIDIA) eller Stream Processors (AMD), 
+        som hanterar parallella beräkningar för grafik och beräkningstunga uppgifter.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">VRAM</h3>
+      <p class="text-sm text-white-700">
+        VRAM är grafikkortets minne och används för att lagra texturer, modeller och bilddata. 
+        Mer VRAM ger bättre prestanda i högupplösta spel och professionell rendering.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Klockfrekvens</h3>
+      <p class="text-sm text-white-700">
+        Klockfrekvensen anger hur snabbt GPU:ns kärnor arbetar. Högre frekvens kan ge bättre FPS i spel.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Ray Tracing / RT Cores</h3>
+      <p class="text-sm text-white-700">
+        Moderna grafikkort har RT Cores för ray tracing, vilket simulerar realistisk ljussättning och reflektioner.
+      </p>
+    </article>
+
+    <article class="component-card">
+      <h3 class="font-bold text-lg mb-2">Strömförbrukning / TDP</h3>
+      <p class="text-sm text-white-700">
+        Grafikkort kan dra mycket ström. TDP anger hur mycket värme och effekt det förbrukar, vilket påverkar PSU-krav och kylning.
+      </p>
+    </article>
+
+  </section>
+
+  <!-- Företag -->
+  <section class="mt-10 mb-6">
+    <h2 class="text-3xl font-bold mb-3">Företag</h2>
+    <section class="component-grid">
+
+      <article class="component-card">
+        <h3 class="font-bold text-lg mb-2">NVIDIA</h3>
+        <img src="img/nvidia_logo.svg.png" alt="NVIDIA Logo" class="brand-logo">
+        <p class="text-sm text-white-700">
+          NVIDIA är ledande inom grafikkort och kända för GeForce-serien. De fokuserar på gaming, AI och ray tracing-teknologi.
+        </p>
+      </article>
+
+      <article class="component-card">
+        <h3 class="font-bold text-lg mb-2">AMD</h3>
+        <img src="img/amd-logo.png" alt="AMD Logo" class="brand-logo">
+        <p class="text-sm text-white-700">
+          AMD tillverkar grafikkort under Radeon-serien. De erbjuder stark multi-core-grafikprestanda till konkurrenskraftiga priser.
+        </p>
+      </article>
+
+      <article class="component-card">
+        <h3 class="font-bold text-lg mb-2">Intel</h3>
+        <img src="img/Intel_logo_(2006-2020).svg.png" alt="Intel Logo" class="brand-logo">
+        <p class="text-sm text-white-700">
+          Intel har nyligen börjat med dedikerade grafikkort (Intel Arc). De fokuserar på spel och lättare rendering för mainstream-användare.
+        </p>
+      </article>
+
+    </section>
+  </section>
+
+  <!-- Tips-sektion -->
+  <section class="mt-10 component-card">
+    <h3 class="font-bold text-lg mb-2">💡 Tips när du väljer GPU</h3>
+    <ul class="list-disc list-inside text-sm text-white-700">
+      <li>Spel → välj GPU med hög klockfrekvens och tillräckligt VRAM för dina spelinställningar.</li>
+      <li>Rendering / 3D → fler CUDA / Stream Cores och mer VRAM ger bättre prestanda.</li>
+      <li>Kontrollera strömförbrukning och att ditt PSU räcker.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="p-4 text-center text-white-600">
+  <p>@ Datorbyggare - 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,17 +1,23 @@
 {
   "cpu": [
-    {
-      "id": 1,
-      "name": "Ryzen 5 5600X",
-      "price": 1899,
-      "socket": "AM4"
-    }
+    {"id":1,"name":"Ryzen 5 5600X","price":1899,"socket":"AM4"},
+    {"id":2,"name":"Intel i5-12600K","price":2299,"socket":"LGA1700"}
   ],
   "gpu": [
-    {
-      "id": 2,
-      "name": "RTX 4060",
-      "price": 3999
-    }
+    {"id":3,"name":"RTX 4060","price":3999,"psuRequirement":550},
+    {"id":4,"name":"RX 6700 XT","price":4999,"psuRequirement":650}
+  ],
+  "ram": [
+    {"id":5,"name":"Corsair Vengeance 16GB DDR4","price":899,"ramType":"DDR4"},
+    {"id":6,"name":"G.Skill Ripjaws 32GB DDR4","price":1499,"ramType":"DDR4"},
+    {"id":11,"name":"Corsair Vengeance 16GB DDR5","price":1299,"ramType":"DDR5"}
+  ],
+  "motherboard": [
+    {"id":7,"name":"MSI B550 Tomahawk","price":1399,"socket":"AM4","ramType":"DDR4"},
+    {"id":8,"name":"ASUS Z690 Prime","price":2199,"socket":"LGA1700","ramType":"DDR5"}
+  ],
+  "psu": [
+    {"id":9,"name":"Corsair RM750x","price":1299,"watt":750},
+    {"id":10,"name":"Seasonic Focus 650W","price":1099,"watt":650}
   ]
 }

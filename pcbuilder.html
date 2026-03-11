@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datorbyggare - Hem</title>
-  <link rel="stylesheet" href="css/main.css">
+  <title>Datorbyggare - Bygg dator</title>
+    <link rel="stylesheet" href="css/main.css">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-gray-900 text-white min-h-screen flex flex-col">
 
-  <header>
-    <nav>
+  <header class="p-4 bg-gray-800">
+    <nav class="flex justify-between items-center">
       <h1 class="text-xl font-bold">Datorbyggare</h1>
       <ul class="hidden md:flex gap-6">
         <li><a href="index.html">Hem</a></li>
@@ -23,21 +23,51 @@
     </nav>
   </header>
 
-  <section class="builder-grid grid md:grid-cols-2 gap-4">
-  <div>
-    <h2 class="font-bold mb-2">Välj CPU</h2>
-    <select id="cpuSelect" class="w-full p-2 border"></select>
-  </div>
+  <main class="flex-grow p-6">
+    <h2 class="text-2xl font-bold mb-4">Bygg din dator</h2>
 
-  <div>
-    <h2 class="font-bold mb-2">Valda delar</h2>
-    <ul id="summary"></ul>
-  </div>
+    <section class="grid md:grid-cols-2 gap-6">
+
+      <div class="space-y-4">
+        <div>
+          <label class="font-bold mb-2 block">Välj CPU</label>
+          <select id="cpuSelect" class="w-full p-2 rounded bg-gray-800 border border-gray-700"></select>
+        </div>
+
+        <div>
+          <label class="font-bold mb-2 block">Välj GPU</label>
+          <select id="gpuSelect" class="w-full p-2 rounded bg-gray-800 border border-gray-700"></select>
+        </div>
+
+        <div>
+          <label class="font-bold mb-2 block">Välj RAM</label>
+          <select id="ramSelect" class="w-full p-2 rounded bg-gray-800 border border-gray-700"></select>
+        </div>
+
+        <div>
+          <label class="font-bold mb-2 block">Välj Moderkort</label>
+          <select id="mbSelect" class="w-full p-2 rounded bg-gray-800 border border-gray-700"></select>
+        </div>
+
+        <div>
+          <label class="font-bold mb-2 block">Välj PSU</label>
+          <select id="psuSelect" class="w-full p-2 rounded bg-gray-800 border border-gray-700"></select>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="font-bold mb-2 text-xl">Valda delar</h2>
+        <ul id="summary" class="space-y-2"></ul>
+        <p class="mt-4 font-bold">Totalt pris: <span id="totalPrice">0</span> SEK</p>
+      </div>
+
     </section>
+  </main>
 
-  <footer>
+  <footer class="p-4 bg-gray-800 text-center">
     <p>@ Datorbyggare - 2026</p>
   </footer>
 
+  <script src="js/pcbuilder.js"></script>
 </body>
 </html>
