@@ -1,21 +1,29 @@
 .button {
-  background-color: $secondary;
+  background-color: $primary;
   color: white;
-  padding: 0.5rem 1rem;
+  padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
-  border: none;
-  cursor: pointer;
-  transition: background 0.3s;
+  display: inline-block;
+  text-decoration: none;
+  transition: background 0.2s;
 
   &:hover {
-    background-color: darken($secondary, 10%);
+    background-color: darken($primary, 10%);
   }
 }
 
-.component-card {
-  background: white;
-  padding: $padding;
+.card {
+  background: $primary;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
   border-radius: 0.5rem;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  margin-bottom: $margin;
+  border: none;
+  background: #2a2a2a;
+  color: white;
 }

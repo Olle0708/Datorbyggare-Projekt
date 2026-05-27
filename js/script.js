@@ -31,6 +31,9 @@ function populateAllSelects() {
   populateSelect("ramSelect", componentsData.ram);
   populateSelect("mbSelect", componentsData.motherboard);
   populateSelect("psuSelect", componentsData.psu);
+  populateSelect("ssdSelect", componentsData.ssd);
+  populateSelect("chassiSelect", componentsData.chassi);
+  populateSelect("cpuCoolerSelect", componentsData.cpuCooler);
 }
 
 function filterCompatibility() {
@@ -67,7 +70,7 @@ function updateSummary() {
   summary.innerHTML = "";
   let total = 0;
 
-  ["cpuSelect","gpuSelect","ramSelect","mbSelect","psuSelect"].forEach(id => {
+  ["cpuSelect","gpuSelect","ramSelect","mbSelect","psuSelect","ssdSelect","chassiSelect","cpuCoolerSelect"].forEach(id => {
     const sel = document.getElementById(id);
     const val = sel.value;
     if(val) {
@@ -88,7 +91,7 @@ function updateSummary() {
 
 // Init
 getComponents().then(() => {
-  ["cpuSelect","gpuSelect","ramSelect","mbSelect","psuSelect"].forEach(id => {
+  ["cpuSelect","gpuSelect","ramSelect","mbSelect","psuSelect","ssdSelect","chassiSelect","cpuCoolerSelect"].forEach(id => {
     document.getElementById(id).addEventListener("change", () => {
       filterCompatibility();
       updateSummary();

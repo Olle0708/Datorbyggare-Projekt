@@ -3,29 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datorbyggare - Hem</title>
+  <title>Forum - Datorbyggare</title>
   <link rel="stylesheet" href="css/main.css">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
 
-  <header>
-    <nav>
-      <h1 class="text-xl font-bold">Datorbyggare</h1>
-      <ul class="hidden md:flex gap-6">
-        <li><a href="index.html">Hem</a></li>
-        <li><a href="component.html">Komponenter</a></li>
-        <li><a href="pcbuilder.html">Bygg dator</a></li>
-        <li><a href="forum.html">Forum</a></li>
-        <li><a href="guides.html">Guider</a></li>
-        <li><a href="contact.html">Kontakt</a></li>
-      </ul>
-    </nav>
-  </header>
+<header>
+  <nav>
+    <h1 class="text-xl font-bold">Datorbyggare</h1>
+    <ul class="hidden md:flex gap-6">
+      <li><a href="index.html">Hem</a></li>
+      <li><a href="component.html">Komponenter</a></li>
+      <li><a href="pcbuilder.html">Bygg dator</a></li>
+      <li><a href="forum.html">Forum</a></li>
+      <li><a href="guides.html">Guider</a></li>
+      <li><a href="contact.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <footer>
-    <p>@ Datorbyggare - 2026</p>
-  </footer>
+<main class="p-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6">Forum</h2>
+
+  <form id="threadForm" class="mb-6">
+  <input type="text" id="title" placeholder="Rubrik" class="input" required>
+  <textarea id="content" placeholder="Skriv din fråga..." class="input"></textarea>
+  <button class="button mt-2">Skapa tråd</button>
+</form>
+
+<div id="threads"></div>
+
+  <div class="space-y-4">
+    <div class="p-4 bg-gray-800 rounded">
+      <h3 class="text-xl font-semibold">💬 Vilken GPU ska jag välja?</h3>
+      <p class="text-sm text-gray-400">Startad av Admin • 12 svar</p>
+    </div>
+
+    <div class="p-4 bg-gray-800 rounded">
+      <h3 class="text-xl font-semibold">🛠️ Problem med RAM-installation</h3>
+      <p class="text-sm text-gray-400">Startad av User123 • 5 svar</p>
+    </div>
+
+    <div class="p-4 bg-gray-800 rounded">
+      <h3 class="text-xl font-semibold">🔥 Bästa gaming build 2026?</h3>
+      <p class="text-sm text-gray-400">Startad av GamerPro • 20 svar</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>@ Datorbyggare - 2026</p>
+</footer>
 
 </body>
 </html>

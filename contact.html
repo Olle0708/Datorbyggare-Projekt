@@ -3,31 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datorbyggare - Hem</title>
+  <title>Kontakt - Datorbyggare</title>
   <link rel="stylesheet" href="css/main.css">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
 
-  <header>
-    <nav>
-      <h1 class="text-xl font-bold">Datorbyggare</h1>
-      <ul class="hidden md:flex gap-6">
-        <li><a href="index.html">Hem</a></li>
-        <li><a href="component.html">Komponenter</a></li>
-        <li><a href="pcbuilder.html">Bygg dator</a></li>
-        <li><a href="forum.html">Forum</a></li>
-        <li><a href="guides.html">Guider</a></li>
-        <li><a href="contact.html">Kontakt</a></li>
-      </ul>
-    </nav>
-  </header>
+<header>
+  <nav>
+    <h1 class="text-xl font-bold">Datorbyggare</h1>
+    <ul class="hidden md:flex gap-6">
+      <li><a href="index.html">Hem</a></li>
+      <li><a href="component.html">Komponenter</a></li>
+      <li><a href="pcbuilder.html">Bygg dator</a></li>
+      <li><a href="forum.html">Forum</a></li>
+      <li><a href="guides.html">Guider</a></li>
+      <li><a href="contact.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
 
-  
+<main class="p-6 max-w-xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6">Kontakta oss</h2>
 
-  <footer>
-    <p>@ Datorbyggare - 2026</p>
-  </footer>
+  <form class="space-y-4">
+    <input type="text" placeholder="Ditt namn" class="w-full p-2 rounded bg-gray-800">
+    <input type="email" placeholder="Din e-post" class="w-full p-2 rounded bg-gray-800">
+    <textarea placeholder="Meddelande" class="w-full p-2 rounded bg-gray-800 h-32"></textarea>
+    
+    <button class="button">Skicka</button>
+  </form>
+</main>
+
+<footer>
+  <p>@ Datorbyggare - 2026</p>
+</footer>
 
 </body>
 </html>

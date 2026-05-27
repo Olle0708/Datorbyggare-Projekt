@@ -1,23 +1,88 @@
 {
   "cpu": [
     {"id":1,"name":"Ryzen 5 5600X","price":1899,"socket":"AM4"},
-    {"id":2,"name":"Intel i5-12600K","price":2299,"socket":"LGA1700"}
+    {"id":2,"name":"Intel i5-12600K","price":2299,"socket":"LGA1700"},
+    {"id":15,"name":"Ryzen 5 7600","price":2499,"socket":"AM5"},
+    {"id":16,"name":"Ryzen 7 7800X3D","price":4499,"socket":"AM5"},
+    {"id":17,"name":"Ryzen 9 7950X","price":6999,"socket":"AM5"},
+    {"id":18,"name":"Intel i5-13600K","price":3299,"socket":"LGA1700"},
+    {"id":19,"name":"Intel i7-13700K","price":4499,"socket":"LGA1700"},
+    {"id":20,"name":"Intel i9-14900K","price":6999,"socket":"LGA1700"},
+    {"id":21,"name":"Intel Core Ultra 5 245K","price":3499,"socket":"LGA1851"},
+    {"id":22,"name":"Intel Core Ultra 7 265K","price":4999,"socket":"LGA1851"}
   ],
+
   "gpu": [
-    {"id":3,"name":"RTX 4060","price":3999,"psuRequirement":550},
-    {"id":4,"name":"RX 6700 XT","price":4999,"psuRequirement":650}
+  {"id":3,"name":"RTX 4060","price":3999,"psuRequirement":550},
+  {"id":4,"name":"RX 6700 XT","price":4999,"psuRequirement":650},
+
+  {"id":23,"name":"RTX 4060 Ti","price":4999,"psuRequirement":600},
+  {"id":24,"name":"RTX 4070 Super","price":7499,"psuRequirement":650},
+  {"id":25,"name":"RTX 4080 Super","price":11999,"psuRequirement":750},
+  {"id":26,"name":"RTX 4090","price":18999,"psuRequirement":850},
+
+  {"id":56,"name":"RTX 5050","price":2999,"psuRequirement":500},
+  {"id":57,"name":"RTX 5060","price":3499,"psuRequirement":550},
+  {"id":58,"name":"RTX 5060 Ti 8GB","price":4299,"psuRequirement":600},
+  {"id":59,"name":"RTX 5060 Ti 16GB","price":4799,"psuRequirement":600},
+
+  {"id":60,"name":"RTX 5070","price":5999,"psuRequirement":650},
+  {"id":61,"name":"RTX 5070 Ti","price":7999,"psuRequirement":700},
+
+  {"id":62,"name":"RTX 5080","price":11999,"psuRequirement":750},
+  {"id":63,"name":"RTX 5090","price":21999,"psuRequirement":1000}
   ],
+
   "ram": [
     {"id":5,"name":"Corsair Vengeance 16GB DDR4","price":899,"ramType":"DDR4"},
     {"id":6,"name":"G.Skill Ripjaws 32GB DDR4","price":1499,"ramType":"DDR4"},
-    {"id":11,"name":"Corsair Vengeance 16GB DDR5","price":1299,"ramType":"DDR5"}
+    {"id":11,"name":"Corsair Vengeance 16GB DDR5","price":1299,"ramType":"DDR5"},
+    {"id":31,"name":"Corsair Vengeance 32GB DDR5","price":1999,"ramType":"DDR5"},
+    {"id":32,"name":"G.Skill Trident Z5 32GB DDR5","price":2299,"ramType":"DDR5"},
+    {"id":33,"name":"Kingston Fury Beast 64GB DDR5","price":3999,"ramType":"DDR5"}
   ],
+
   "motherboard": [
     {"id":7,"name":"MSI B550 Tomahawk","price":1399,"socket":"AM4","ramType":"DDR4"},
-    {"id":8,"name":"ASUS Z690 Prime","price":2199,"socket":"LGA1700","ramType":"DDR5"}
+    {"id":8,"name":"ASUS Z690 Prime","price":2199,"socket":"LGA1700","ramType":"DDR5"},
+    {"id":34,"name":"MSI B650 Tomahawk","price":2499,"socket":"AM5","ramType":"DDR5"},
+    {"id":35,"name":"ASUS ROG Strix B650E-F","price":3299,"socket":"AM5","ramType":"DDR5"},
+    {"id":36,"name":"Gigabyte X670 Aorus Elite","price":3999,"socket":"AM5","ramType":"DDR5"},
+    {"id":37,"name":"MSI Z790 Tomahawk","price":3499,"socket":"LGA1700","ramType":"DDR5"},
+    {"id":38,"name":"ASUS Z790 Hero","price":6999,"socket":"LGA1700","ramType":"DDR5"},
+    {"id":39,"name":"ASUS Z890 Prime","price":3999,"socket":"LGA1851","ramType":"DDR5"}
   ],
+
   "psu": [
     {"id":9,"name":"Corsair RM750x","price":1299,"watt":750},
-    {"id":10,"name":"Seasonic Focus 650W","price":1099,"watt":650}
+    {"id":10,"name":"Seasonic Focus 650W","price":1099,"watt":650},
+    {"id":40,"name":"Corsair RM850x","price":1599,"watt":850},
+    {"id":41,"name":"Seasonic Prime TX-1000","price":2999,"watt":1000},
+    {"id":42,"name":"Be Quiet Straight Power 12 850W","price":1999,"watt":850},
+    {"id":43,"name":"ASUS ROG Thor 1200W","price":3999,"watt":1200}
+  ],
+
+  "ssd": [
+    {"id":12,"name":"Kingston 2TB","price":1299},
+    {"id":44,"name":"Samsung 990 Pro 2TB","price":1999},
+    {"id":45,"name":"WD Black SN850X 2TB","price":1899},
+    {"id":46,"name":"Crucial T700 PCIe 5.0 2TB","price":2999},
+    {"id":47,"name":"Kingston KC3000 2TB","price":1699}
+  ],
+
+  "chassi": [
+    {"id":13,"name":"NZXT H5","price":1299},
+    {"id":48,"name":"Lian Li Lancool 216","price":1399},
+    {"id":49,"name":"Fractal Design North","price":1799},
+    {"id":50,"name":"Corsair 4000D Airflow","price":1299},
+    {"id":51,"name":"Phanteks NV5","price":1999}
+  ],
+
+  "cpuCooler": [
+    {"id":14,"name":"Arctic 360","price":1299},
+    {"id":52,"name":"Noctua NH-D15","price":1199},
+    {"id":53,"name":"Corsair iCUE H150i Elite","price":1999},
+    {"id":54,"name":"DeepCool AK620","price":799},
+    {"id":55,"name":"NZXT Kraken Elite 360","price":2999}
   ]
 }
